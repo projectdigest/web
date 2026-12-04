@@ -56,3 +56,14 @@ We wanted to understand how ASVs partitioned across host species. We also wanted
 #### No 6. Synthesis
 
 In this section we pull together the results and try to make sense of the microbiomes from these herbivorous reef fish. How are ASVs partitioning across host? How similar are these ASVs to sequences from other studies? What can these patterns tell us about host specificity?Workflows can be found on the [Synthesis page](https://projectdigest.github.io/6_synthesis.html) or you can download the raw [`.Rmd` file](https://github.com/projectdigest/web/blob/master/build//6_synthesis.Rmd).
+
+
+## License
+
+This repository uses a dual-licensing model to cover both software/code and instructional/visual materials:
+
+* **Code and Pipelines:** All R scripts, R Markdown source code, and executable bioinformatics pipelines are licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the code, provided you include the original copyright notice.
+* **Text, Visuals, and Presentations:** All written instructional content, diagrams, visuals, slide decks, and rendered HTML web pages are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt this material for any purpose, provided you give appropriate credit.
+
+### How to Cite
+If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository.
