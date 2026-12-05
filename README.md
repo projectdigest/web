@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/216279947.svg)](https://doi.org/10.5281/zenodo.24869592)
+
 This repo contains reproducible workflows for the study *[Intestinal microbes: an axis of functional diversity among large marine consumers](https://doi.org/10.1098/rspb.2019.2367)*. Repo contains all the R Markdown files and R code for processing and analyzing different data types.
 
 ## Goals of the Study
@@ -66,4 +68,4 @@ This repository uses a dual-licensing model to cover both software/code and inst
 * **Text, Visuals, and Presentations:** All written instructional content, diagrams, visuals, slide decks, and rendered HTML web pages are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt this material for any purpose, provided you give appropriate credit.
 
 ### How to Cite
-If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository.
+If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository's [![DOI](https://zenodo.org/badge/github/216279947.svg)](https://doi.org/10.5281/zenodo.24869592).
